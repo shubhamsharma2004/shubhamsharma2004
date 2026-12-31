@@ -83,11 +83,11 @@ I'm a Software Developer at <b>Findoc Investmart Pvt. Ltd.</b> with <b>2.5+ year
 <!-- LATEST_PROJECTS:START -->
 | Project | Description | Language | Last Updated |
 |---|---|---|---|
+| [nearby-marketplace](https://github.com/shubhamsharma2004/nearby-marketplace) · [Live](https://nearby-marketplace-six.vercel.app) | Find shops, food and services near any place, using live OpenStreetMap data | Python | 2026-12-30 |
+| [topic-social-feed](https://github.com/shubhamsharma2004/topic-social-feed) · [Live](https://topic-social-feed.vercel.app) | One feed for any topic across YouTube and Hacker News | Python | 2026-12-30 |
 | [Ai-Support_Agent](https://github.com/shubhamsharma2004/Ai-Support_Agent) |  | TypeScript | 2026-12-02 |
 | [learning-in-public](https://github.com/shubhamsharma2004/learning-in-public) | My learning-in-public notebook: System Design, Backend Architecture and AI/LLM app development notes with code. | - | 2026-11-02 |
 | [DSA-Daily](https://github.com/shubhamsharma2004/DSA-Daily) | One DSA problem a day: clean solutions with explanations and complexity analysis. | Python | 2026-11-02 |
-| [StockProof](https://github.com/shubhamsharma2004/StockProof) · [Live](https://stock-proof.vercel.app) | Stock market insights platform providing technical indicators, financial analysis, market sentiment, news, portfolio analytics, and investment research using free market data sources. | JavaScript | 2026-10-26 |
-| [Shubham_Portfolio](https://github.com/shubhamsharma2004/Shubham_Portfolio) · [Live](https://shubham-portfolio-kappa-woad.vercel.app) |  | HTML | 2026-10-22 |
 <!-- LATEST_PROJECTS:END -->
 
 <sub>⚙️ This section updates automatically every day via GitHub Actions.</sub>
